@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skateboarding: History, Culture & Innovation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            margin-top: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #34495e;
+            margin: 25px 0 15px 0;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #3498db;
+            transition: color 0.3s ease;
+        }
+        h2:hover {
+            color: #3498db;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .stat-card {
+            background: linear-gradient(135deg, #74b9ff, #0984e3);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .timeline {
+            position: relative;
+            margin: 30px 0;
+        }
+        .timeline-item {
+            background: #f8f9fa;
+            margin: 15px 0;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+        .timeline-item:hover {
+            background: #e9ecef;
+        }
+        .year {
+            font-weight: bold;
+            color: #3498db;
+            font-size: 1.2em;
+        }
+        .nav-tabs {
+            display: flex;
+            margin: 20px 0;
+            border-bottom: 2px solid #ddd;
+        }
+        .tab {
+            padding: 10px 20px;
+            background: #f8f9fa;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-radius: 5px 5px 0 0;
+        }
+        .tab:hover, .tab.active {
+            background: #3498db;
+            color: white;
+        }
+        .tab-content {
+            display: none;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 0 5px 5px 5px;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                padding: 15px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            .nav-tabs {
+                flex-wrap: wrap;
+            }
+            .tab {
+                flex: 1;
+                min-width: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛹 Skateboarding: From Sidewalk Surfing to Olympic Sport</h1>
+        
+        <div class="gallery">
+            <img src="https://cdn11.bigcommerce.com/s-6hzem4akng/images/stencil/1280x1280/products/433/8745/Natural_White-Wheels__60871.1752173125.jpg?c=2" alt="Woodie Blank Skateboard Complete">
+            <img src="https://i.ebayimg.com/images/g/4uQAAOSwv0tVNVlZ/s-l1200.jpg" alt="Children's Mini Skateboard">
+            <img src="https://store.irationmusic.com/cdn/shop/files/IrationBoard2.png?v=1732579563" alt="Can't Look Back Skateboard Deck">
+            <img src="https://nhsskatedirect.com/cdn/shop/files/11116148_118581_81912_860in_x_3195in_Screaming_Hand_Santa_Cruz_Skateboard_Deck_size_860inx3195in_1000x.jpg?v=1749657633" alt="Santa Cruz Screaming Hand Deck">
+        </div>
+
+        <div class="nav-tabs">
+            <button class="tab active" onclick="showTab('history')">History</button>
+            <button class="tab" onclick="showTab('anatomy')">Anatomy</button>
+            <button class="tab" onclick="showTab('culture')">Culture</button>
+            <button class="tab" onclick="showTab('trends')">Trends</button>
+        </div>
+
+        <div id="history" class="tab-content active">
+            <h2>Origins and Evolution</h2>
+            <p>Skateboarding emerged in 1959 as "sidewalk surfing" when California surfers attached roller-skate wheels to wooden boards. This creative solution allowed surfers to practice their moves when waves weren't available.</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="year">1959</div>
+                    <p>First commercial skateboards appeared, inspired by homemade versions</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="year">Mid-1970s</div>
+                    <p>Revival with polyurethane wheels and kicktail invention</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="year">1978</div>
+                    <p>Alan "Ollie" Gelfand invented the ollie for vert skating</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="year">1982</div>
+                    <p>Rodney Mullen adapted ollie to flat ground and invented kickflip</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="year">2021</div>
+                    <p>Skateboarding became an Olympic sport at Tokyo Games</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="anatomy" class="tab-content">
+            <h2>Skateboard Components</h2>
+            <p>A typical skateboard is about 32 inches long and 9 inches wide, consisting of three main components:</p>
+            <ul style="margin: 20px 0; padding-left: 30px;">
+                <li><strong>Deck:</strong> The board itself, featuring kicktail and nose</li>
+                <li><strong>Trucks:</strong> Metal assemblies with axle, hanger, and cushioning</li>
+                <li><strong>Wheels:</strong> Polyurethane wheels for durability and grip</li>
+            </ul>
+            <p>Variants include longboards (38-60 inches) for cruising, street luge boards (up to 8.5 feet), and compact Penny boards introduced in 2010.</p>
+        </div>
+
+        <div id="culture" class="tab-content">
+            <h2>Culture and Community</h2>
+            <p>Skateboarding has developed a rich youth subculture emphasizing creativity and individuality. The Z-Boys of 1970s California fused surfing and skating, creating a cultural phenomenon captured in "Dogtown and Z-Boys."</p>
+            
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number">3.1M</div>
+                    <div>New participants (2019-2022)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">35%</div>
+                    <div>Female participation growth</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">60%</div>
+                    <div>Women skaters increase (2018-2022)</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="trends" class="tab-content">
+            <h2>Modern Innovations</h2>
+            <p>The skateboard industry is embracing sustainability with eco-friendly materials like bamboo and recycled plastics. Technology-enhanced boards are revolutionizing the sport:</p>
+            <ul style="margin: 20px 0; padding-left: 30px;">
+                <li><strong>Electric skateboards:</strong> Eco-friendly urban transportation</li>
+                <li><strong>Smart skateboards:</strong> Real-time performance data via sensors</li>
+                <li><strong>Self-balancing boards:</strong> AI-powered stability features</li>
+                <li><strong>3D-printed decks:</strong> Customizable designs and materials</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            const tabs = document.querySelectorAll('.tab');
+            const contents = document.querySelectorAll('.tab-content');
+            
+            tabs.forEach(tab => tab.classList.remove('active'));
+            contents.forEach(content => content.classList.remove('active'));
+            
+            event.target.classList.add('active');
+            document.getElementById(tabName).classList.add('active');
+        }
+
+        document.querySelectorAll('.gallery img').forEach(img => {
+            img.addEventListener('click', function() {
+                const overlay = document.createElement('div');
+                overlay.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);display:flex;justify-content:center;align-items:center;z-index:1000;cursor:pointer;';
+                const enlargedImg = document.createElement('img');
+                enlargedImg.src = this.src;
+                enlargedImg.style.cssText = 'max-width:90%;max-height:90%;border-radius:10px;';
+                overlay.appendChild(enlargedImg);
+                document.body.appendChild(overlay);
+                overlay.onclick = () => document.body.removeChild(overlay);
+            });
+        });
+    </script>
+</body>
+</html>
